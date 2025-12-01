@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 🩵</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="kiss.png" type="image/x-icon">
+</head>
+
+<body class="relative overflow-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 w-full p-8 flex justify-between items-center z-20 font-bold">
+    <div class="logo">
+      <p class="text-base leading-none tracking-wide">Always Yours 👻</p>
+    </div>
+
+    <div class="nav-items flex items-center gap-2 text-[#fff7d8] font-bold">
+      <p class="text-base leading-none cursor-pointer">Just</p>
+      <p class="text-base leading-none cursor-pointer">Feeeeeeeeeeeeeeeeeeeel</p>
+      <p class="text-base leading-none cursor-pointer">Me</p>
+
+      <button id="openLetterBtn"
+        class="outline-none border-2 border-[#fff5cc] rounded-full text-[#fff5cc] bg-transparent text-base px-4 py-2 cursor-pointer hover:bg-[#fff5cc]/10 transition">
+        Read Message
+      </button>
+    </div>
+  </nav>
+
+  <!-- WATER RIPPLE SHADER BACKGROUND -->
+  <div id="canvas-container"></div>
+
+  <!-- HERO MESSAGE (REVEAL AFTER TV CLICK) -->
+  <footer class="fixed bottom-0 left-0 w-full p-8 flex justify-center items-end z-10 pointer-events-none">
+
+    <h1 class="text-4xl font-bold leading-tight w-2/5 text-[#fff8e6] text-center drop-shadow-md">
+      The TV wasn’t broken.<br />
+      The static wasn’t noise.<br />
+      It was my heart,<br />
+      trying to guide you here.
+    </h1>
+  </footer>
+
+  <!-- SECRET LOVE LETTER MODAL -->
+  <div id="loveLetter"
+    class="hidden fixed top-0 left-0 w-full h-full bg-black/60 backdrop-blur-md flex items-center justify-center z-30">
+
+    <div class="bg-[#fff9e7] text-[#2b221a] rounded-2xl shadow-2xl p-10 max-w-2xl mx-4 text-center animate-fadeIn">
+
+      <h3 class="text-3xl font-extrabold mb-6">A Smol Letter ❤️</h3>
+
+      <p class="text-lg leading-relaxed mb-6">
+        I know I could have just texted you…<br>
+        or told you casually…<br><br>
+        but you deserve something more beautiful than simple words.
+      </p>
+
+      <p class="text-lg leading-relaxed mb-6">
+        You deserve a moment.
+        A world.
+        A feeling.
+        Something that slows you down…
+        the same way you slow my heart in the best way possible.
+      </p>
+
+      <p class="text-xl font-semibold leading-relaxed mb-6">
+        You mean more to me than I ever let myself say out loud.
+      </p>
+
+      <p class="text-lg leading-relaxed mb-8">
+        And if the TV is not working, it’s bcz for 57 beautiful months… <br>
+        you’ve been the only thing I want to watch, hear, feel or look at.
+      </p>
+      <h2 class="text-2xl mb-6 font-bold">Happppiiiee Monthiversary My Love </h2>
+      <button id="closeLetterBtn"
+        class="px-6 py-3 rounded-full bg-[#e18b4c] text-white font-semibold shadow-md hover:bg-[#d57e3f] transition-all duration-200 cursor-pointer">
+        Close
+      </button>
+    </div>
+
+  </div>
+
+
+
+  <script type="module" src="script.js"></script>
+
+  <!-- LOVE LETTER SCRIPT -->
+  <script>
+    const openBtn = document.getElementById("openLetterBtn");
+    const closeBtn = document.getElementById("closeLetterBtn");
+    const letter = document.getElementById("loveLetter");
+
+    openBtn?.addEventListener("click", () => {
+      letter.classList.remove("hidden");
+    });
+
+    closeBtn?.addEventListener("click", () => {
+      letter.classList.add("hidden");
+    });
+  </script>
+
+</body>
+
+</html>
